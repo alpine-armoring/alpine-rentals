@@ -157,6 +157,7 @@ const hearOptions = [
   'Third-Party Review',
   'I already know about Alpine Armoring',
   'Via "ArmoredVehicles.com" site',
+  'duPont Registry',
   'Friend',
   'Other',
 ];
