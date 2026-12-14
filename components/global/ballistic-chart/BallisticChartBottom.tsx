@@ -59,7 +59,7 @@ const BallisticChartBottom = (props) => {
     },
     {
       name: 'BZ',
-      text: 'Brillouin Zone',
+      text: 'Armor-Piercing Incendiary (Russian designation)',
     },
   ];
 
@@ -85,7 +85,7 @@ const BallisticChartBottom = (props) => {
       text: 'British Standards Institution',
     },
     {
-      name: 'HOSDM',
+      name: 'HOSDB',
       text: 'The UK Home Office Scientific Development Branch',
     },
     {
@@ -98,7 +98,7 @@ const BallisticChartBottom = (props) => {
     },
     {
       name: 'ISO',
-      text: 'International Standards Organization',
+      text: 'International Organization for Standardization',
     },
     {
       name: 'AS/NZS',

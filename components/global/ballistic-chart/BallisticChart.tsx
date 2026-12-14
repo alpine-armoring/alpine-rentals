@@ -31,7 +31,7 @@ const BallisticChart = () => {
       level: ['2'],
       nij: 'HG1',
       cen: 'BR2',
-      weight: ['124 grains', '15.55 grams'],
+      weight: ['124 grains', '8.04 grams'],
       type: ['FMJ/RN'],
       typeFull: ['Full Metal Jacket / Round Nose'],
       velocity: ['1,305 ft/s (398 m/s)'],
