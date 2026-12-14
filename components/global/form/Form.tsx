@@ -158,6 +158,8 @@ const hearOptions = [
   'I already know about Alpine Armoring',
   'Via "ArmoredVehicles.com" site',
   'duPont Registry',
+  'News Outlet',
+  'Other Publication',
   'Friend',
   'Other',
 ];
@@ -329,6 +331,9 @@ const Form: React.FC<FormProps> = ({ vehicles }) => {
     }
   };
 
+  const validateHear = (value: string): string =>
+    value ? '' : 'Please tell us how you heard about us';
+
   const validateDates = () => {
     if (!fromDate) {
       return 'From Date is required';
@@ -368,6 +373,7 @@ const Form: React.FC<FormProps> = ({ vehicles }) => {
       email: validateEmail(email),
       phone: validatePhone(phone),
       mobile: validateMobile(mobile),
+      hear: validateHear(hear),
       state: validateState(state),
       dates: validateDates(),
       message: validateMessage(message),
@@ -599,10 +605,12 @@ const Form: React.FC<FormProps> = ({ vehicles }) => {
         className={`${styles.form_group} ${errors.hear ? styles.error : ''}`}
       >
         <Dropdown
-          label="How Did You Hear About Us?"
+          label="How Did You Hear About Us?*"
           options={hearOptions}
           selectedOption={hear}
-          setSelectedOption={setHear}
+          setSelectedOption={(value) =>
+            handleFieldChange('hear', value, validateHear, setHear)
+          }
           isActive={isHearDropdownActive}
           setIsActive={setIsHearDropdownActive}
         />
